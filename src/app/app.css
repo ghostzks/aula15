@@ -1,0 +1,17 @@
+.container {
+  background-color: #505050;
+
+}
+
+.card-body {
+  background-color: #818181;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.card-header {
+  background-color: #404040;
+  color: white;
+  padding: 10px;
+  border-radius: 5px 5px 0 0;
+}
